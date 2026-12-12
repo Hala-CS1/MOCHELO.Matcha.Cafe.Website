@@ -30,8 +30,8 @@ The project focuses on designing and developing a matcha café website that allo
 
 * Project Source Code (ZIP)
 * Project Report (PDF)
-* Phone Views 
-* Website Demo Video 2
+* Phone Views (mp4)
+* Desktop Views (mp4)
 
 ## Course
 
