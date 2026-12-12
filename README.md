@@ -1,10 +1,10 @@
-🍵 MOCHELO – Matcha Cafe Website
+# 🍵 MOCHELO – Matcha Cafe Website
 
 This is a group project for the Web Development course.
 
 The project focuses on designing and developing a matcha café website that allows users to explore matcha drinks, desserts, and matcha products through an interactive and user-friendly interface.
 
-Website Features
+## Website Features
 
 • Home page with an interactive slideshow
 • Matcha drinks menu
@@ -17,7 +17,7 @@ Website Features
 • Customer messages and suggestions management
 • Responsive and user-friendly design
 
-Technologies Used
+## Technologies Used
 
 • HTML
 • CSS
@@ -26,13 +26,13 @@ Technologies Used
 • MySQL
 • phpMyAdmin
 
-Files
+## Files
 
 • Project Source Code (ZIP)
 • Project Report (PDF)
 • Website Demo Video 1
 • Website Demo Video 2
 
-Course
+## Course
 
 Web Development
